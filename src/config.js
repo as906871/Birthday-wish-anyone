@@ -13,7 +13,7 @@ const config = {
 
   // Optional background music: put a file at public/music.mp3 (leave as is),
   // or set to "" to hide the music button.
-  music: "https://audiomack.com/tabun-sutradhar/song/chand-si-mehbooba-ho-meri-instrumental"
+  music: "https://audiomack.com/tabun-sutradhar/song/chand-si-mehbooba-ho-meri-instrumental",
 
   // ---------- Intro ----------
   introLine: "Someone who adores you made something special…",
